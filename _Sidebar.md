@@ -6,4 +6,4 @@
 1. [Task mode](Task-mode)
 
 ## Examples
-1. [Register telegram message](Register-aiogram-message)
+1. [Register telegram message](Register-telegram-message)

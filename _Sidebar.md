@@ -4,3 +4,6 @@
 
 ## Features
 1. [Task mode](Task-mode)
+
+## Examples
+1. [Register aiogram message]

@@ -1,3 +1,3 @@
-### First steps
-How to install
+## First steps
+[How to install](How-to-install)
 How to use

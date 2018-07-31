@@ -1,5 +1,3 @@
 ## First steps
-
-[How to install](How-to-install)
-
-[How to use](How-to-use)
+1. [How to install](How-to-install)
+2. [How to use](How-to-use)

@@ -11,7 +11,7 @@ TELEGRAM_TOKEN = 'BOT TOKEN HERE'
 CHATBASE_TOKEN = 'CB TOKEN HERE'
 
 loop = asyncio.get_event_loop()
-bot = Bot(token=API_TOKEN, loop=loop)
+bot = Bot(token=TELEGRAM_TOKEN, loop=loop)
 dp = Dispatcher(bot)
 cb = Chatbase(CHATBASE_TOKEN, platform='Telegram', loop=loop, task_mode=True)
 

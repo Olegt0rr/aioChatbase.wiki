@@ -4,6 +4,7 @@
 
 ## Features
 1. [Task mode](Task-mode)
+2. [Pool mode](Pool-mode)
 
 ## Examples
 1. [Register telegram message](Register-telegram-message)

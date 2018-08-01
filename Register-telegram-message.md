@@ -15,8 +15,8 @@ bot = Bot(token=API_TOKEN, loop=loop)
 dp = Dispatcher(bot)
 cb = Chatbase(CHATBASE_TOKEN, platform='Telegram', loop=loop, task_mode=True)
 
-@dp.message_handler(commands=['help'])
-async def receive_help(message: types.Message):
+@dp.message_handler(commands=['start'])
+async def receive_start(message: types.Message):
     user = message.from_user
     await cb.register_message(user_id=user.id, intent='help command')
     await message.reply("Powered by aiogram.")

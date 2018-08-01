@@ -14,4 +14,4 @@ from aiochatbase import Chatbase
 cb = Chatbase(CHATBASE_TOKEN, BOT_PLATFORM, pool_size=5)
 ```
 
-In this case every 5+ messages will be sent to chatbase server in single API request.
+In this case every 5+ messages all of them will be sent to chatbase server in single API request.
